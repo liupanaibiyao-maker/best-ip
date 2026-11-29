@@ -1,0 +1,855 @@
+{
+  "generatedAt": "2026-11-29T18:30:36.860625+08:00",
+  "sourceUrl": "https://bestcf.pages.dev/",
+  "location": "CN",
+  "items": [
+    {
+      "ip": "87.120.237.36",
+      "port": 81,
+      "latencyMs": 239,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.21.90.134",
+      "port": 443,
+      "latencyMs": 31,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.66.141.180",
+      "port": 443,
+      "latencyMs": 41,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.66.195.113",
+      "port": 443,
+      "latencyMs": 42,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "111.250.35.22",
+      "port": 443,
+      "latencyMs": 49,
+      "speedMBps": 18.286840846255124,
+      "bucket": "10-20M",
+      "reachable": true
+    },
+    {
+      "ip": "125.230.69.184",
+      "port": 443,
+      "latencyMs": 57,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "45.32.123.57",
+      "port": 443,
+      "latencyMs": 57,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.25.242.13",
+      "port": 443,
+      "latencyMs": 59,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "188.166.214.16",
+      "port": 443,
+      "latencyMs": 61,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.21.91.8",
+      "port": 443,
+      "latencyMs": 63,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "43.128.135.99",
+      "port": 443,
+      "latencyMs": 69,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.66.195.185",
+      "port": 443,
+      "latencyMs": 70,
+      "speedMBps": 11.428371856546322,
+      "bucket": "10-20M",
+      "reachable": true
+    },
+    {
+      "ip": "175.41.232.194",
+      "port": 443,
+      "latencyMs": 76,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.66.139.239",
+      "port": 443,
+      "latencyMs": 81,
+      "speedMBps": 18.182913599735606,
+      "bucket": "10-20M",
+      "reachable": true
+    },
+    {
+      "ip": "159.89.203.141",
+      "port": 443,
+      "latencyMs": 81,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "52.195.211.175",
+      "port": 443,
+      "latencyMs": 84,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.64.145.18",
+      "port": 443,
+      "latencyMs": 96,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "122.10.119.252",
+      "port": 443,
+      "latencyMs": 97,
+      "speedMBps": 0.17763606450491698,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "161.118.235.148",
+      "port": 443,
+      "latencyMs": 103,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "52.193.2.88",
+      "port": 443,
+      "latencyMs": 103,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "141.164.44.60",
+      "port": 443,
+      "latencyMs": 105,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "8.212.13.94",
+      "port": 443,
+      "latencyMs": 106,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "185.180.18.189",
+      "port": 443,
+      "latencyMs": 114,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "216.23.82.231",
+      "port": 443,
+      "latencyMs": 115,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "103.195.191.70",
+      "port": 443,
+      "latencyMs": 118,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "4.194.113.191",
+      "port": 443,
+      "latencyMs": 120,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "178.93.160.132",
+      "port": 443,
+      "latencyMs": 121,
+      "speedMBps": 7.329107021334064,
+      "bucket": "5-10M",
+      "reachable": true
+    },
+    {
+      "ip": "13.213.109.65",
+      "port": 443,
+      "latencyMs": 125,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "35.74.168.128",
+      "port": 443,
+      "latencyMs": 131,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "161.33.172.160",
+      "port": 443,
+      "latencyMs": 138,
+      "speedMBps": 6.048213553874954,
+      "bucket": "5-10M",
+      "reachable": true
+    },
+    {
+      "ip": "167.179.77.74",
+      "port": 443,
+      "latencyMs": 142,
+      "speedMBps": 3.562370097677612,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "13.113.192.247",
+      "port": 443,
+      "latencyMs": 144,
+      "speedMBps": 7.035626470452333,
+      "bucket": "5-10M",
+      "reachable": true
+    },
+    {
+      "ip": "172.236.139.181",
+      "port": 443,
+      "latencyMs": 144,
+      "speedMBps": 1.7334314082548743,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.198.160",
+      "port": 443,
+      "latencyMs": 165,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "192.243.114.63",
+      "port": 443,
+      "latencyMs": 168,
+      "speedMBps": 6.4976548849685685,
+      "bucket": "5-10M",
+      "reachable": true
+    },
+    {
+      "ip": "52.69.2.225",
+      "port": 443,
+      "latencyMs": 168,
+      "speedMBps": 17.816542489530185,
+      "bucket": "10-20M",
+      "reachable": true
+    },
+    {
+      "ip": "104.20.0.8",
+      "port": 443,
+      "latencyMs": 173,
+      "speedMBps": 11.349125223943677,
+      "bucket": "10-20M",
+      "reachable": true
+    },
+    {
+      "ip": "108.162.198.17",
+      "port": 443,
+      "latencyMs": 176,
+      "speedMBps": 9.122046383547927,
+      "bucket": "5-10M",
+      "reachable": true
+    },
+    {
+      "ip": "104.26.0.5",
+      "port": 443,
+      "latencyMs": 178,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "154.9.243.154",
+      "port": 443,
+      "latencyMs": 180,
+      "speedMBps": 0.1153509416813751,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.46.160",
+      "port": 443,
+      "latencyMs": 183,
+      "speedMBps": 0.14989687200329935,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.16.0.8",
+      "port": 443,
+      "latencyMs": 184,
+      "speedMBps": 0.11432825535057271,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.21.107.156",
+      "port": 443,
+      "latencyMs": 184,
+      "speedMBps": 0.12185942909190045,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "4.240.110.47",
+      "port": 443,
+      "latencyMs": 184,
+      "speedMBps": 2.281779655752147,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.16.0.5",
+      "port": 443,
+      "latencyMs": 185,
+      "speedMBps": 0.3053359277530573,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "139.180.132.106",
+      "port": 443,
+      "latencyMs": 185,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "188.114.96.1",
+      "port": 443,
+      "latencyMs": 186,
+      "speedMBps": 0.8210143199741342,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "108.162.198.19",
+      "port": 443,
+      "latencyMs": 186,
+      "speedMBps": 0.36602449515972735,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.197.43",
+      "port": 443,
+      "latencyMs": 187,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "188.114.99.1",
+      "port": 443,
+      "latencyMs": 187,
+      "speedMBps": 0.6560507232807021,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.197.111",
+      "port": 443,
+      "latencyMs": 188,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.18.32.95",
+      "port": 443,
+      "latencyMs": 189,
+      "speedMBps": 1.6488792897243603,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.18.35.109",
+      "port": 443,
+      "latencyMs": 190,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "108.162.198.15",
+      "port": 443,
+      "latencyMs": 190,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.16.0.9",
+      "port": 443,
+      "latencyMs": 191,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.16.0.1",
+      "port": 443,
+      "latencyMs": 191,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "108.162.198.1",
+      "port": 443,
+      "latencyMs": 191,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.19.34.37",
+      "port": 443,
+      "latencyMs": 191,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.67.69.124",
+      "port": 443,
+      "latencyMs": 192,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.197.182",
+      "port": 443,
+      "latencyMs": 192,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "139.180.220.87",
+      "port": 443,
+      "latencyMs": 192,
+      "speedMBps": 6.480133726309587,
+      "bucket": "5-10M",
+      "reachable": true
+    },
+    {
+      "ip": "104.18.46.40",
+      "port": 443,
+      "latencyMs": 193,
+      "speedMBps": 0.21049386594874425,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.25.0.9",
+      "port": 443,
+      "latencyMs": 193,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.24.0.3",
+      "port": 443,
+      "latencyMs": 193,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.25.0.8",
+      "port": 443,
+      "latencyMs": 193,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.198.63",
+      "port": 443,
+      "latencyMs": 193,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.197.157",
+      "port": 443,
+      "latencyMs": 193,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "206.189.95.91",
+      "port": 443,
+      "latencyMs": 193,
+      "speedMBps": 0.3510136063587943,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.64.158.95",
+      "port": 443,
+      "latencyMs": 194,
+      "speedMBps": 0.18632529725595945,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.193.93",
+      "port": 443,
+      "latencyMs": 194,
+      "speedMBps": 2.225189558042688,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.192.97",
+      "port": 443,
+      "latencyMs": 194,
+      "speedMBps": 3.832874505715997,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.64.32.8",
+      "port": 443,
+      "latencyMs": 195,
+      "speedMBps": 0.3551428761674548,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "172.64.32.3",
+      "port": 443,
+      "latencyMs": 195,
+      "speedMBps": 2.923311757057857,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.198.74",
+      "port": 443,
+      "latencyMs": 195,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.192.101",
+      "port": 443,
+      "latencyMs": 195,
+      "speedMBps": 6.881273498907887,
+      "bucket": "5-10M",
+      "reachable": true
+    },
+    {
+      "ip": "104.18.43.42",
+      "port": 443,
+      "latencyMs": 196,
+      "speedMBps": 1.591352925991344,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "108.162.192.4",
+      "port": 443,
+      "latencyMs": 196,
+      "speedMBps": 2.173539967052914,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "188.114.96.3",
+      "port": 443,
+      "latencyMs": 196,
+      "speedMBps": 0.18560006916025112,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.17.134.131",
+      "port": 443,
+      "latencyMs": 196,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.198.208",
+      "port": 443,
+      "latencyMs": 196,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.197.100",
+      "port": 443,
+      "latencyMs": 196,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "141.11.149.89",
+      "port": 2053,
+      "latencyMs": 189,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "138.197.194.78",
+      "port": 2053,
+      "latencyMs": 216,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "129.158.198.241",
+      "port": 2053,
+      "latencyMs": 362,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "108.162.198.11",
+      "port": 2096,
+      "latencyMs": 194,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "23.27.11.104",
+      "port": 8443,
+      "latencyMs": 101,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "158.101.88.149",
+      "port": 8443,
+      "latencyMs": 110,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "108.165.255.164",
+      "port": 8443,
+      "latencyMs": 153,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "161.33.205.206",
+      "port": 8443,
+      "latencyMs": 180,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "152.70.237.30",
+      "port": 8443,
+      "latencyMs": 186,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.198.46",
+      "port": 8443,
+      "latencyMs": 187,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "179.253.233.55",
+      "port": 8443,
+      "latencyMs": 196,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "104.18.42.243",
+      "port": 8443,
+      "latencyMs": 200,
+      "speedMBps": 0.30035814434753316,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "135.125.190.192",
+      "port": 8443,
+      "latencyMs": 207,
+      "speedMBps": 3.2800244073975064,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.198.132",
+      "port": 8443,
+      "latencyMs": 208,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "192.204.33.19",
+      "port": 8443,
+      "latencyMs": 240,
+      "speedMBps": 0.02870458342188576,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.197.76",
+      "port": 8443,
+      "latencyMs": 241,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "162.159.198.158",
+      "port": 8443,
+      "latencyMs": 255,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "154.26.190.226",
+      "port": 8443,
+      "latencyMs": 271,
+      "speedMBps": 0.028449643937116922,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "221.152.90.208",
+      "port": 12297,
+      "latencyMs": 105,
+      "speedMBps": 7.133541790325623,
+      "bucket": "5-10M",
+      "reachable": true
+    },
+    {
+      "ip": "98.98.142.58",
+      "port": 20205,
+      "latencyMs": 247,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "98.98.207.249",
+      "port": 20205,
+      "latencyMs": 331,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "98.98.142.53",
+      "port": 20205,
+      "latencyMs": 376,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "129.146.134.26",
+      "port": 34237,
+      "latencyMs": 252,
+      "speedMBps": 0.20790337779342463,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "175.41.179.37",
+      "port": 51262,
+      "latencyMs": 130,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    },
+    {
+      "ip": "64.90.10.179",
+      "port": 59613,
+      "latencyMs": 314,
+      "speedMBps": 0,
+      "bucket": "\u003c5M",
+      "reachable": true
+    }
+  ]
+}
